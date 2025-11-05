@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Share Resources | Rural Connect</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div id="navbar"></div>
+
+  <!-- Share Section with Background -->
+  <section class="share-section" style="background-image: url('./assets/images/tools/tractor.jpg'); background-size: cover; background-position: center; padding: 60px 20px; color: white; text-align: center;">
+    <div class="overlay" style="background-color: rgba(0,0,0,0.5); padding: 40px; border-radius: 10px;">
+      <h2>Share Your Tools or Equipment</h2>
+      <p>Post your available items so others in your community can rent or use them.</p>
+    </div>
+  </section>
+
+  <!-- Form Section -->
+  <section class="share-form-section">
+    <form id="shareForm" class="share-form">
+      <label>Tool/Equipment Name</label>
+      <input type="text" id="resourceName" placeholder="e.g., Tractor, Sprayer" required>
+
+      <label>Description</label>
+      <textarea id="resourceDesc" placeholder="Write a short description" required></textarea>
+
+      <label>Rent Price (per day)</label>
+      <input type="number" id="resourcePrice" placeholder="Enter price" required>
+
+      <button type="submit" class="btn">Share Now</button>
+    </form>
+  </section>
+
+  <!-- Gallery Section -->
+  <section class="tool-gallery">
+    <h2>Popular Shared Tools</h2>
+    <div class="tool-container">
+      <div class="tool-card">
+        <img src="./assets/images/tools/tractor.jpg" alt="Tractor">
+        <h3>Tractor</h3>
+      </div>
+      <div class="tool-card">
+        <img src="./assets/images/tools/pump.jpg" alt="Pump">
+        <h3>Water Pump</h3>
+      </div>
+      <div class="tool-card">
+        <img src="./assets/images/tools/seeds.jpg" alt="Seeds">
+        <h3>Seed Packets</h3>
+      </div>
+      <div class="tool-card">
+        <img src="./assets/images/tools/fertilizer.jpg" alt="Fertilizer">
+        <h3>Fertilizer Bag</h3>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <div id="footer"></div>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/api.js"></script>
+</body>
+</html>

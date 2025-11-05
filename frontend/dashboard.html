@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | Rural Connect</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div id="navbar"></div>
+
+  <!-- Dashboard Header with Background Image -->
+  <section class="dashboard-header" style="background-image: url('images/dashboard/dashboard-bg.jpg'); background-size: cover; background-position: center; padding: 40px 0; text-align: center; color: white;">
+    <img src="./assets/images/dashboard/profile.jpg" alt="User Profile" class="profile-pic" style="width: 100px; height: 100px; border-radius: 50%; border: 3px solid white;">
+    <h2>Welcome to Your Dashboard</h2>
+    <p>Manage your shared tools, rental requests, and training sessions here.</p>
+  </section>
+
+  <!-- Dashboard Content -->
+  <section class="dashboard">
+    <div class="dash-container">
+
+      <div class="dash-card">
+        <h3>Your Shared Resources</h3>
+        <div id="userResources" class="data-list">Loading...</div>
+      </div>
+
+      <div class="dash-card">
+        <h3>Active Rentals</h3>
+        <div id="userRentals" class="data-list">Loading...</div>
+      </div>
+
+      <div class="dash-card">
+        <h3>Training Enrollments</h3>
+        <div id="userTrainings" class="data-list">Loading...</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <div id="footer"></div>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/api.js"></script>
+</body>
+</html>
